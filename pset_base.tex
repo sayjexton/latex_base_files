@@ -1,0 +1,66 @@
+\documentclass{article}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{enumerate}
+\usepackage{color}
+
+\title{TITLE}
+\author{AUTHOR}
+\date{DATE}
+
+\begin{document}
+
+\newcommand{\twobytwo}[4]{\begin{bmatrix} #1&#2\\#3&#4 \end{bmatrix}}
+\newcommand{\itwobytwo}{\begin{bmatrix} 1&0\\0&1 \end{bmatrix}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\pa}{\varphi_a}
+\newcommand{\xtimes}[2]{\underbrace{#1+#1+...+#1}_{#2 \text{ times}}}
+\newcommand{\mxtimes}[2]{\underbrace{#1 \cdot #1 \cdot ... \cdot #1}_{#2 \text{ times}}}
+\newcommand{\n}{\\}
+\newcommand{\nl}{\\ \newline}
+
+\maketitle
+
+\color{red} \subsubsection*{NOTE}
+THIS IS A NOTE. Also, the template for this document generally came from Overleaf. \color{black}
+
+% SECTION 1
+\section*{SECTION 1}
+
+% PROBLEM 1
+\subsection*{1. THIS IS A PROBLEM}
+
+% PART A
+\subsubsection*{a. THIS IS A PART OF A PROBLEM}
+This is a solution. These are facts:
+\begin{align*}
+    x+y &= z & a+b &= c \\
+    z-x &= y & c-b &= a.
+\end{align*}
+
+% PART B
+\subsubsection*{b. THIS IS ANOTHER PART}
+This is a lot of the letter $a$:
+\begin{align*}
+    \xtimes{a}{n} \neq \mxtimes{a}{n}.
+\end{align*}
+This is a quick way to write a $2 \times 2$ matrix: $\twobytwo{1}{2}{3}{4}$. This is a quick way to write a binomial combination $\binom{1}{2}$.
+
+% PART C
+\subsubsection*{c. THIS IS THE LAST PART}
+These are some things in a numbered list:
+\begin{enumerate}
+    \item The integers: $\Z$.
+    \item The rationals: $\Q$.
+    \item The reals: $\R$.
+    \item The complex numbers: $\C$.
+    \item I forget the shorthand for this symbol sometimes: $\varphi$.
+\end{enumerate}
+This is a sentence. I want this sentence to be apart from the next one. \n
+This is the next one. I want the next sentence to be very far away from this one. \nl
+This is the last sentence.
+
+\end{document}
